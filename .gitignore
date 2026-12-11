@@ -1,0 +1,13 @@
+# Python environment
+.venv/
+
+# Environment secrets
+.env
+**/.env
+
+# Python generated files
+__pycache__/
+*.py[cod]
+
+# Testing cache
+.pytest_cache/
